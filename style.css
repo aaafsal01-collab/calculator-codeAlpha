@@ -1,0 +1,95 @@
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: radial-gradient(circle at center, #0f2027, #203a43, #2c5364);
+  font-family: "Segoe UI", sans-serif;
+  color: #fff;
+}
+
+.container {
+  display: flex;
+  gap: 20px;
+}
+
+.glass {
+  backdrop-filter: blur(20px);
+  background: rgba(255,255,255,0.08);
+  border-radius: 20px;
+  box-shadow: 0 8px 40px rgba(0,0,0,0.6), inset 0 0 20px rgba(0,255,255,0.3);
+}
+
+.calculator {
+  width: 380px;
+  padding: 20px;
+}
+
+.display input {
+  width: 100%;
+  height: 60px;
+  font-size: 1.6em;
+  text-align: right;
+  background: none;
+  border: none;
+  color: #00ffea;
+  outline: none;
+  margin-bottom: 15px;
+}
+
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 10px;
+}
+
+button {
+  padding: 15px;
+  border: none;
+  border-radius: 12px;
+  background: rgba(0,255,255,0.1);
+  color: #fff;
+  font-size: 1.1em;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.2s;
+  text-shadow: 0 0 8px #00ffe6;
+}
+
+button:hover {
+  background: #00ffe6;
+  color: black;
+  box-shadow: 0 0 15px #00ffe6, 0 0 30px #00ffe6;
+}
+
+.equals {
+  grid-column: span 1;
+  background: #00ffe6;
+  color: black;
+  font-size: 1.3em;
+  box-shadow: 0 0 15px #00ffe6;
+}
+
+.history {
+  width: 200px;
+  padding: 15px;
+}
+
+.history h3 {
+  margin: 0 0 10px;
+  color: #00ffe6;
+}
+
+.history ul {
+  list-style: none;
+  padding: 0;
+  max-height: 380px;
+  overflow-y: auto;
+}
+
+.history li {
+  padding: 5px;
+  font-size: 0.9em;
+  border-bottom: 1px solid rgba(255,255,255,0.2);
+}
